@@ -1,0 +1,35 @@
+# 核心依赖
+numpy==1.26.4
+opencv-python==4.9.0.80
+Pillow==10.4.0
+PyQt5==5.15.9
+PyQtWebEngine==5.15.7
+torch==2.6.0
+torchvision==0.21.0
+ultralytics==8.3.94
+tqdm==4.67.1
+
+# UI相关依赖
+PyQt-Fluent-Widgets==1.7.6
+QDarkStyle==3.2.3
+
+# 数据处理
+pandas==2.2.3
+matplotlib==3.10.1
+seaborn==0.13.2
+
+# 图像处理
+albumentations==2.0.4
+scikit-learn==1.6.1
+scipy==1.13.0
+
+# 性能优化
+psutil==5.9.8
+
+# 其他可选依赖
+tensorboard==2.19.0
+mysql-connector-python==9.3.0
+
+# 注：对于需要GPU加速的环境，请确保安装对应版本的CUDA工具包
+# 例如：torch==2.6.0+cu124 表示需要CUDA 12.4版本支持
+# 如不需要GPU加速，可使用CPU版本的PyTorch 
